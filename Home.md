@@ -3,10 +3,11 @@
 ### video de ayuda 
 https://www.youtube.com/watch?v=qdec2M4NwT0 
 
--instalar:
- https://git-scm.com/download/win 
--nuevo proyecto
--consola ejecutar git init 
+**instalar:**
+* https://git-scm.com/download/win 
+* nuevo proyecto
+* consola ejecutar 
+* git init 
 
 crear repositorio en github
  
